@@ -1,3 +1,5 @@
+公開済のパッケージ: https://www.npmjs.com/package/@t--takai/renovate-config
+
 # 参考 - References
 
 ## みんなの設定
